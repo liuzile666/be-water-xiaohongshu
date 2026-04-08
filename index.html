@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be Water · 小红书推广内容</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    min-height: 100vh;
+    background: linear-gradient(170deg, #0a1628 0%, #0d2847 40%, #1a4a6e 100%);
+    font-family: 'Noto Sans SC', sans-serif;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+  }
+
+  .hero {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .hero .drop {
+    font-size: 64px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 4px 30px rgba(77,184,209,0.5));
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .hero .title {
+    font-family: 'Georgia', serif;
+    font-size: 64px;
+    font-style: italic;
+    background: linear-gradient(135deg, #89d4e0, #fff, #4db8d1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 8px;
+    margin-bottom: 12px;
+  }
+  .hero .subtitle {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 18px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 8px;
+    margin-bottom: 10px;
+  }
+  .hero .desc {
+    font-size: 14px;
+    color: rgba(255,255,255,0.4);
+    max-width: 400px;
+    line-height: 1.8;
+    margin: 20px auto 0;
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    max-width: 1000px;
+  }
+
+  .card {
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    text-decoration: none;
+    color: #fff;
+    display: block;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255,255,255,0.2);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 40px rgba(77,184,209,0.1);
+  }
+
+  .card-header {
+    height: 160px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .card:nth-child(1) .card-header {
+    background: linear-gradient(135deg, #0d2847, #2d7da8);
+  }
+  .card:nth-child(2) .card-header {
+    background: linear-gradient(135deg, #2d5a3a, #6b9b5a);
+  }
+  .card:nth-child(3) .card-header {
+    background: linear-gradient(135deg, #2a3a6a, #5a80b0);
+  }
+  .card-header .icon {
+    font-size: 56px;
+    position: relative;
+    z-index: 2;
+  }
+  .card-header .set-num {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .card-body {
+    padding: 24px 22px 28px;
+  }
+  .card-body h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .card-body .en-title {
+    font-family: 'Georgia', serif;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    font-style: italic;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+  }
+  .card-body .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .card-body .tag {
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 4px 10px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.6);
+  }
+  .card-body .recipe {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+  .card-body .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #89d4e0;
+    letter-spacing: 1px;
+  }
+  .card-body .cta .arrow {
+    transition: transform 0.3s;
+  }
+  .card:hover .cta .arrow {
+    transform: translateX(4px);
+  }
+
+  .footer {
+    margin-top: 60px;
+    text-align: center;
+    color: rgba(255,255,255,0.25);
+    font-size: 12px;
+    line-height: 2;
+  }
+  .footer a {
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+  }
+  .footer a:hover {
+    color: #89d4e0;
+  }
+
+  .pages-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 3px 10px;
+    font-size: 10px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="drop">💧</div>
+  <div class="title">Be Water</div>
+  <div class="subtitle">小 红 书 推 广 内 容</div>
+  <p class="desc">从香港的湖河海出发，以水为引，探寻最地道的港式鲜味。三套图文，十二页故事，每一口都是水的馈赠。</p>
+</div>
+
+<div class="cards">
+
+  <!-- Set 1 -->
+  <a class="card" href="xiaohongshu-set1-victoria-harbour.html">
+    <div class="card-header">
+      <div class="set-num">Set 01</div>
+      <div class="icon">🌊</div>
+    </div>
+    <div class="card-body">
+      <h3>维多利亚港篇</h3>
+      <div class="en-title">Victoria Harbour · Sea</div>
+      <div class="tags">
+        <span class="tag">🦐 南丫岛鲜虾</span>
+        <span class="tag">🐟 流浮山生蚝</span>
+        <span class="tag">🦀 西贡花蟹</span>
+      </div>
+      <p class="recipe">招牌菜：避风塘炒蟹<br>品牌语：上善若水</p>
+      <div class="cta">查看全部 4 页 <span class="arrow">→</span></div>
+      <div class="pages-badge">4 Pages · 海的故事</div>
+    </div>
+  </a>
+
+  <!-- Set 2 -->
+  <a class="card" href="xiaohongshu-set2-shing-mun-river.html">
+    <div class="card-header">
+      <div class="set-num">Set 02</div>
+      <div class="icon">🏞️</div>
+    </div>
+    <div class="card-body">
+      <h3>城门河篇</h3>
+      <div class="en-title">Shing Mun River · River</div>
+      <div class="tags">
+        <span class="tag">🐟 沙田乌头鱼</span>
+        <span class="tag">🥬 新界西洋菜</span>
+        <span class="tag">🍄 大帽山野菇</span>
+      </div>
+      <p class="recipe">招牌菜：姜葱蒸乌头<br>品牌语：随水而生</p>
+      <div class="cta">查看全部 4 页 <span class="arrow">→</span></div>
+      <div class="pages-badge">4 Pages · 河的故事</div>
+    </div>
+  </a>
+
+  <!-- Set 3 -->
+  <a class="card" href="xiaohongshu-set3-high-island-reservoir.html">
+    <div class="card-header">
+      <div class="set-num">Set 03</div>
+      <div class="icon">⛰️</div>
+    </div>
+    <div class="card-body">
+      <h3>万宜水库篇</h3>
+      <div class="en-title">High Island Reservoir · Lake</div>
+      <div class="tags">
+        <span class="tag">🦑 西贡墨鱼</span>
+        <span class="tag">🫛 山泉豆腐</span>
+        <span class="tag">🌱 山泉芽菜</span>
+      </div>
+      <p class="recipe">招牌菜：椒盐鲜鱿<br>品牌语：万物归水</p>
+      <div class="cta">查看全部 4 页 <span class="arrow">→</span></div>
+      <div class="pages-badge">4 Pages · 湖的故事</div>
+    </div>
+  </a>
+
+</div>
+
+<div class="footer">
+  <p>Be Water · Hong Kong 🇭🇰 · 小红书推广系列</p>
+  <p>每张卡片 390×520px · 截图即可发布</p>
+</div>
+
+</body>
+</html>

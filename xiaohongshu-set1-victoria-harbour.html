@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be Water · 维多利亚港篇</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    background: #1a1a1a;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+  
+  .page {
+    width: 390px;
+    height: 520px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    flex-shrink: 0;
+  }
+  
+  /* ========== PAGE 1: Victoria Harbour ========== */
+  .page1 {
+    background: linear-gradient(170deg, #0a1628 0%, #0d2847 30%, #1a4a6e 55%, #2d7da8 75%, #4db8d1 90%, #89d4e0 100%);
+  }
+  .page1::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: 
+      radial-gradient(ellipse 120% 40% at 50% 85%, rgba(255,255,255,0.08) 0%, transparent 70%),
+      radial-gradient(circle at 20% 20%, rgba(255,255,255,0.03) 0%, transparent 50%);
+  }
+  .page1 .water-shimmer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: 
+      repeating-linear-gradient(90deg, transparent, rgba(255,255,255,0.03) 2px, transparent 4px),
+      linear-gradient(180deg, transparent 0%, rgba(77,184,209,0.2) 50%, rgba(137,212,224,0.15) 100%);
+    animation: shimmer 4s ease-in-out infinite;
+  }
+  @keyframes shimmer {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+  }
+  .page1 .skyline {
+    position: absolute;
+    bottom: 180px;
+    left: 0;
+    right: 0;
+    height: 120px;
+  }
+  .page1 .building {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(15,35,60,0.9), rgba(10,22,40,0.95));
+    border-radius: 2px 2px 0 0;
+  }
+  .page1 .building::after {
+    content: '';
+    position: absolute;
+    top: 5px; left: 15%; right: 15%;
+    bottom: 10px;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(255,200,80,0.4) 0px,
+      rgba(255,200,80,0.4) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+  }
+  .page1 .b1 { left: 5%; width: 28px; height: 70px; }
+  .page1 .b2 { left: 14%; width: 22px; height: 95px; }
+  .page1 .b3 { left: 22%; width: 18px; height: 60px; }
+  .page1 .b4 { left: 30%; width: 35px; height: 110px; }
+  .page1 .b5 { left: 40%; width: 15px; height: 85px; }
+  .page1 .b6 { left: 47%; width: 30px; height: 75px; }
+  .page1 .b7 { left: 56%; width: 20px; height: 100px; }
+  .page1 .b8 { left: 64%; width: 25px; height: 65px; }
+  .page1 .b9 { left: 73%; width: 32px; height: 90px; }
+  .page1 .b10 { left: 84%; width: 20px; height: 55px; }
+  .page1 .b11 { left: 90%; width: 28px; height: 78px; }
+  
+  .page1 .hero-text {
+    position: absolute;
+    top: 60px;
+    left: 30px;
+    right: 30px;
+    z-index: 10;
+  }
+  .page1 .hero-text .brand-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.8);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .page1 .hero-text h1 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.2;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    margin-bottom: 12px;
+  }
+  .page1 .hero-text h1 .en {
+    display: block;
+    font-family: 'Georgia', serif;
+    font-size: 52px;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 4px;
+    background: linear-gradient(135deg, #89d4e0, #fff, #4db8d1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 4px;
+  }
+  .page1 .hero-text .subtitle {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    font-weight: 300;
+    max-width: 280px;
+  }
+  .page1 .origin-badge {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px;
+    padding: 18px 20px;
+    z-index: 10;
+  }
+  .page1 .origin-badge .label {
+    font-size: 10px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .page1 .origin-badge p {
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+  }
+
+  /* ========== PAGE 2: Ingredients ========== */
+  .page2 {
+    background: linear-gradient(170deg, #f5f0e8 0%, #ede6d8 100%);
+  }
+  .page2 .header-strip {
+    background: linear-gradient(135deg, #1a4a6e, #0d2847);
+    padding: 20px 28px 16px;
+  }
+  .page2 .header-strip .tag {
+    font-size: 10px;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .page2 .header-strip h2 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 26px;
+    color: #fff;
+    font-weight: 700;
+    margin-top: 6px;
+  }
+  .page2 .header-strip h2 span {
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.7;
+    margin-left: 8px;
+  }
+  .page2 .ingredients-grid {
+    padding: 20px 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .page2 .ingredient-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px 16px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  }
+  .page2 .ingredient-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+  .page2 .ingredient-card:nth-child(1)::before { background: linear-gradient(90deg, #e74c3c, #f39c12); }
+  .page2 .ingredient-card:nth-child(2)::before { background: linear-gradient(90deg, #2ecc71, #1abc9c); }
+  .page2 .ingredient-card:nth-child(3)::before { background: linear-gradient(90deg, #3498db, #2980b9); }
+  .page2 .ingredient-card:nth-child(4)::before { background: linear-gradient(90deg, #e67e22, #d35400); }
+  .page2 .ingredient-card .emoji-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  .page2 .ingredient-card h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 4px;
+  }
+  .page2 .ingredient-card .eng {
+    font-size: 10px;
+    color: #95a5a6;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .page2 .ingredient-card p {
+    font-size: 11.5px;
+    color: #7f8c8d;
+    line-height: 1.6;
+  }
+  .page2 .bottom-note {
+    margin: 0 22px;
+    padding: 14px 18px;
+    background: rgba(26,74,110,0.06);
+    border-radius: 12px;
+    border-left: 3px solid #1a4a6e;
+  }
+  .page2 .bottom-note p {
+    font-size: 11px;
+    color: #5d6d7e;
+    line-height: 1.6;
+  }
+
+  /* ========== PAGE 3: Recipe ========== */
+  .page3 {
+    background: #fff;
+  }
+  .page3 .recipe-header {
+    background: linear-gradient(135deg, #2d7da8, #1a4a6e);
+    padding: 22px 28px 18px;
+    position: relative;
+  }
+  .page3 .recipe-header::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 0;
+    border-left: 14px solid transparent;
+    border-right: 14px solid transparent;
+    border-top: 14px solid #1a4a6e;
+  }
+  .page3 .recipe-header .tag {
+    font-size: 10px;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .page3 .recipe-header h2 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 24px;
+    color: #fff;
+    margin-top: 6px;
+  }
+  .page3 .steps-container {
+    padding: 28px 24px 16px;
+  }
+  .page3 .step {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+  }
+  .page3 .step-num {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    background: linear-gradient(135deg, #2d7da8, #4db8d1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 2px;
+  }
+  .page3 .step-content h4 {
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .page3 .step-content p {
+    font-size: 12px;
+    color: #7f8c8d;
+    line-height: 1.6;
+  }
+  .page3 .step-divider {
+    width: 1px;
+    height: 12px;
+    background: #e0e0e0;
+    margin-left: 15.5px;
+    margin-bottom: 4px;
+  }
+  .page3 .tip-box {
+    margin: 8px 24px 20px;
+    padding: 14px 16px;
+    background: linear-gradient(135deg, #fff8e1, #fff3cd);
+    border-radius: 12px;
+    border: 1px solid #ffe082;
+  }
+  .page3 .tip-box .tip-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #f57f17;
+    margin-bottom: 6px;
+  }
+  .page3 .tip-box p {
+    font-size: 11px;
+    color: #8d6e00;
+    line-height: 1.6;
+  }
+
+  /* ========== PAGE 4: Brand Callback ========== */
+  .page4 {
+    background: linear-gradient(170deg, #0a1628 0%, #0d2847 40%, #1a4a6e 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .page4::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(circle at 30% 70%, rgba(77,184,209,0.15) 0%, transparent 50%),
+      radial-gradient(circle at 70% 30%, rgba(45,125,168,0.1) 0%, transparent 50%);
+  }
+  .page4 .water-ripple {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.06);
+    animation: ripple 4s ease-out infinite;
+  }
+  .page4 .ripple1 { width: 300px; height: 300px; top: 50%; left: 50%; margin: -150px 0 0 -150px; }
+  .page4 .ripple2 { width: 450px; height: 450px; top: 50%; left: 50%; margin: -225px 0 0 -225px; animation-delay: 1s; }
+  .page4 .ripple3 { width: 600px; height: 600px; top: 50%; left: 50%; margin: -300px 0 0 -300px; animation-delay: 2s; }
+  @keyframes ripple {
+    0% { transform: scale(0.8); opacity: 1; }
+    100% { transform: scale(1.2); opacity: 0; }
+  }
+  .page4 .brand-content {
+    z-index: 10;
+    position: relative;
+  }
+  .page4 .brand-content .water-drop {
+    font-size: 48px;
+    margin-bottom: 24px;
+    filter: drop-shadow(0 4px 20px rgba(77,184,209,0.4));
+  }
+  .page4 .brand-content .be-water {
+    font-family: 'Georgia', serif;
+    font-size: 56px;
+    font-style: italic;
+    background: linear-gradient(135deg, #89d4e0, #fff, #4db8d1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 6px;
+    margin-bottom: 16px;
+    text-shadow: none;
+  }
+  .page4 .brand-content .cn-text {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 18px;
+    color: rgba(255,255,255,0.7);
+    font-weight: 400;
+    margin-bottom: 30px;
+    letter-spacing: 6px;
+  }
+  .page4 .brand-content .quote {
+    max-width: 280px;
+    margin: 0 auto 30px;
+    padding: 16px 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+  .page4 .brand-content .quote p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.8;
+    font-style: italic;
+  }
+  .page4 .brand-content .cta {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    padding: 10px 28px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.8);
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .page4 .brand-content .cta:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.5);
+  }
+
+  /* Page labels */
+  .page-label {
+    position: absolute;
+    top: -28px;
+    left: 0;
+    font-size: 11px;
+    color: #888;
+    font-weight: 500;
+  }
+  .page-wrapper {
+    position: relative;
+    padding-top: 36px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== PAGE 1: 维多利亚港 起源 ===== -->
+<div class="page-wrapper">
+  <div class="page-label">📖 第一页 · 起源</div>
+  <div class="page page1">
+    <div class="skyline">
+      <div class="building b1"></div>
+      <div class="building b2"></div>
+      <div class="building b3"></div>
+      <div class="building b4"></div>
+      <div class="building b5"></div>
+      <div class="building b6"></div>
+      <div class="building b7"></div>
+      <div class="building b8"></div>
+      <div class="building b9"></div>
+      <div class="building b10"></div>
+      <div class="building b11"></div>
+    </div>
+    <div class="water-shimmer"></div>
+    <div class="hero-text">
+      <div class="brand-tag">🌊 Be Water Series</div>
+      <h1>
+        维港之水
+        <span class="en">Be Water</span>
+      </h1>
+      <p class="subtitle">一道好菜的起点，是一片好水。从维多利亚港的晨光开始，寻味香港。</p>
+    </div>
+    <div class="origin-badge">
+      <div class="label">📍 Origin Story</div>
+      <p>维多利亚港，东西长约11公里，是全球三大天然良港之一。潮汐涌动间，孕育了香港最鲜活的海味文化——从避风塘到西贡码头，每一口鲜都源自这片水。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PAGE 2: 食材锁定 ===== -->
+<div class="page-wrapper">
+  <div class="page-label">🦐 第二页 · 食材</div>
+  <div class="page page2">
+    <div class="header-strip">
+      <div class="tag">🔒 Local Catch</div>
+      <h2>锁定维港鲜味 <span>· 当季之选</span></h2>
+    </div>
+    <div class="ingredients-grid">
+      <div class="ingredient-card">
+        <div class="emoji-icon">🦐</div>
+        <h3>南丫岛鲜虾</h3>
+        <div class="eng">Lamma Island Shrimp</div>
+        <p>近海捕捞，肉质弹牙，自带海水的清甜。春夏最肥美。</p>
+      </div>
+      <div class="ingredient-card">
+        <div class="emoji-icon">🐟</div>
+        <h3>流浮山生蚝</h3>
+        <div class="eng">Lau Fau Shan Oyster</div>
+        <p>后海湾咸淡水交汇处，养出的蚝肉饱满鲜嫩，港人至爱。</p>
+      </div>
+      <div class="ingredient-card">
+        <div class="emoji-icon">🦀</div>
+        <h3>西贡花蟹</h3>
+        <div class="eng">Sai Kung Flower Crab</div>
+        <p>西贡海域的招牌，蟹膏丰腴，清蒸最能释放鲜甜。</p>
+      </div>
+      <div class="ingredient-card">
+        <div class="emoji-icon">🌿</div>
+        <h3>本地姜葱</h3>
+        <div class="eng">Local Ginger & Scallion</div>
+        <p>新界菜田直供，是海鲜料理的灵魂搭档。辛香提鲜，不可或缺。</p>
+      </div>
+    </div>
+    <div class="bottom-note">
+      <p>💡 所有食材均源自香港本地水域及农田，从捕捞到餐桌不超过24小时，锁住每一分鲜味。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PAGE 3: 做法 ===== -->
+<div class="page-wrapper">
+  <div class="page-label">🍳 第三页 · 做法</div>
+  <div class="page page3">
+    <div class="recipe-header">
+      <div class="tag">👨‍🍳 Recipe</div>
+      <h2>避风塘炒蟹 · 经典港味</h2>
+    </div>
+    <div class="steps-container">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>处理花蟹</h4>
+          <p>花蟹洗净切块，用厨房纸吸干水分，均匀裹上薄薄一层生粉，备用。</p>
+        </div>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>油炸定型</h4>
+          <p>热锅宽油至180°C，蟹块入锅炸至外壳金红酥脆，约2-3分钟，捞出沥油。</p>
+        </div>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>爆香蒜蓉</h4>
+          <p>另起锅，小火慢炒大量蒜蓉至金黄酥香，加入干辣椒段、豆豉爆香。</p>
+        </div>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>翻炒收汁</h4>
+          <p>倒回蟹块，大火快速翻炒，让蒜酥均匀裹满蟹身。撒葱花，起锅即成！</p>
+        </div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-title">💡 大厨小贴士</div>
+      <p>蒜蓉一定要小火慢炒到金黄，急火容易发苦。蟹要现买现做，"水"的新鲜度决定一切——这就是 Be Water 的哲学。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PAGE 4: Brand Callback ===== -->
+<div class="page-wrapper">
+  <div class="page-label">💧 第四页 · 品牌</div>
+  <div class="page page4">
+    <div class="water-ripple ripple1"></div>
+    <div class="water-ripple ripple2"></div>
+    <div class="water-ripple ripple3"></div>
+    <div class="brand-content">
+      <div class="water-drop">💧</div>
+      <div class="be-water">Be Water</div>
+      <div class="cn-text">上 善 若 水</div>
+      <div class="quote">
+        <p>"水，是一切鲜味的起源。<br>从维港的潮汐到你的餐桌，<br>我们只做一件事——<br>把最好的水，变成最好的味道。"</p>
+      </div>
+      <div class="cta">探索更多 →</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
